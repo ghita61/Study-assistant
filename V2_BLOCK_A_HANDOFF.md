@@ -354,3 +354,4 @@ data/figures/figures.json       # document, page, size, position of each figure
 index/figures_clip.npy          # CLIP vectors of the figures
 V2_BLOCK_A_HANDOFF.md           # this file, with progress up to date
 ```
+| 2026-11-29 | Block A | A2 | vlm.py written (Gemini via LangChain, same models and order as V1, image sent as base64 PNG, resized to 1024 px max). Checked on 5 figures from 5 PDFs (Mars_p22_1, Sun_p12_1, Moon_p17_2, Solar_System_p17_1, Jupiter_p14_2): 5 of 5 explanations matched the real figure (observed on a small test). Tiny grey image (24x24): the answer says it cannot tell what it shows. 503 fallback not forced during tests (the loop over the 3 models is in place, no run crashed). Remark: for the Moon figure the answer added historical context (Galileo) that may not be visible on the image. |
