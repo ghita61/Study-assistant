@@ -1,0 +1,2382 @@
+[
+  {
+    "id": "Earth_p1_1",
+    "file": "data/figures/Earth_p1_1.jpeg",
+    "document": "Earth",
+    "page": 1,
+    "width": 330,
+    "height": 330,
+    "bbox": [
+      319.5,
+      162.0,
+      529.5,
+      372.0
+    ]
+  },
+  {
+    "id": "Earth_p4_1",
+    "file": "data/figures/Earth_p4_1.jpeg",
+    "document": "Earth",
+    "page": 4,
+    "width": 250,
+    "height": 187,
+    "bbox": [
+      362.2,
+      65.2,
+      549.8,
+      205.5
+    ]
+  },
+  {
+    "id": "Earth_p6_1",
+    "file": "data/figures/Earth_p6_1.jpeg",
+    "document": "Earth",
+    "page": 6,
+    "width": 250,
+    "height": 169,
+    "bbox": [
+      362.2,
+      168.0,
+      549.8,
+      294.8
+    ]
+  },
+  {
+    "id": "Earth_p7_1",
+    "file": "data/figures/Earth_p7_1.png",
+    "document": "Earth",
+    "page": 7,
+    "width": 500,
+    "height": 210,
+    "bbox": [
+      287.2,
+      45.0,
+      549.8,
+      155.2
+    ]
+  },
+  {
+    "id": "Earth_p7_2",
+    "file": "data/figures/Earth_p7_2.png",
+    "document": "Earth",
+    "page": 7,
+    "width": 250,
+    "height": 164,
+    "bbox": [
+      355.5,
+      354.0,
+      543.0,
+      477.0
+    ]
+  },
+  {
+    "id": "Earth_p8_1",
+    "file": "data/figures/Earth_p8_1.jpeg",
+    "document": "Earth",
+    "page": 8,
+    "width": 250,
+    "height": 187,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      185.2
+    ]
+  },
+  {
+    "id": "Earth_p8_2",
+    "file": "data/figures/Earth_p8_2.png",
+    "document": "Earth",
+    "page": 8,
+    "width": 330,
+    "height": 168,
+    "bbox": [
+      302.2,
+      437.2,
+      549.8,
+      563.2
+    ]
+  },
+  {
+    "id": "Earth_p9_1",
+    "file": "data/figures/Earth_p9_1.png",
+    "document": "Earth",
+    "page": 9,
+    "width": 250,
+    "height": 175,
+    "bbox": [
+      362.2,
+      200.2,
+      549.8,
+      331.5
+    ]
+  },
+  {
+    "id": "Earth_p10_1",
+    "file": "data/figures/Earth_p10_1.jpeg",
+    "document": "Earth",
+    "page": 10,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      232.5
+    ]
+  },
+  {
+    "id": "Earth_p11_1",
+    "file": "data/figures/Earth_p11_1.png",
+    "document": "Earth",
+    "page": 11,
+    "width": 250,
+    "height": 268,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      246.0
+    ]
+  },
+  {
+    "id": "Earth_p12_1",
+    "file": "data/figures/Earth_p12_1.jpeg",
+    "document": "Earth",
+    "page": 12,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      65.2,
+      549.8,
+      252.8
+    ]
+  },
+  {
+    "id": "Earth_p13_1",
+    "file": "data/figures/Earth_p13_1.jpeg",
+    "document": "Earth",
+    "page": 13,
+    "width": 250,
+    "height": 200,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      195.0
+    ]
+  },
+  {
+    "id": "Earth_p13_2",
+    "file": "data/figures/Earth_p13_2.png",
+    "document": "Earth",
+    "page": 13,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      402.0,
+      549.8,
+      589.5
+    ]
+  },
+  {
+    "id": "Earth_p15_1",
+    "file": "data/figures/Earth_p15_1.jpeg",
+    "document": "Earth",
+    "page": 15,
+    "width": 250,
+    "height": 166,
+    "bbox": [
+      362.2,
+      485.2,
+      549.8,
+      609.8
+    ]
+  },
+  {
+    "id": "Earth_p18_1",
+    "file": "data/figures/Earth_p18_1.jpeg",
+    "document": "Earth",
+    "page": 18,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      184.5,
+      549.8,
+      372.0
+    ]
+  },
+  {
+    "id": "Earth_p20_1",
+    "file": "data/figures/Earth_p20_1.png",
+    "document": "Earth",
+    "page": 20,
+    "width": 250,
+    "height": 167,
+    "bbox": [
+      362.2,
+      354.8,
+      549.8,
+      480.0
+    ]
+  },
+  {
+    "id": "Earth_p20_2",
+    "file": "data/figures/Earth_p20_2.png",
+    "document": "Earth",
+    "page": 20,
+    "width": 250,
+    "height": 158,
+    "bbox": [
+      362.2,
+      558.0,
+      549.8,
+      676.5
+    ]
+  },
+  {
+    "id": "Earth_p22_1",
+    "file": "data/figures/Earth_p22_1.jpeg",
+    "document": "Earth",
+    "page": 22,
+    "width": 250,
+    "height": 353,
+    "bbox": [
+      396.8,
+      45.0,
+      549.8,
+      261.8
+    ]
+  },
+  {
+    "id": "Earth_p22_2",
+    "file": "data/figures/Earth_p22_2.jpeg",
+    "document": "Earth",
+    "page": 22,
+    "width": 250,
+    "height": 198,
+    "bbox": [
+      66.8,
+      516.8,
+      201.8,
+      623.2
+    ]
+  },
+  {
+    "id": "Earth_p22_3",
+    "file": "data/figures/Earth_p22_3.jpeg",
+    "document": "Earth",
+    "page": 22,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      231.0,
+      502.5,
+      366.0,
+      637.5
+    ]
+  },
+  {
+    "id": "Earth_p22_4",
+    "file": "data/figures/Earth_p22_4.jpeg",
+    "document": "Earth",
+    "page": 22,
+    "width": 250,
+    "height": 167,
+    "bbox": [
+      395.2,
+      525.0,
+      530.2,
+      615.0
+    ]
+  },
+  {
+    "id": "Jupiter_p1_1",
+    "file": "data/figures/Jupiter_p1_1.png",
+    "document": "Jupiter",
+    "page": 1,
+    "width": 330,
+    "height": 299,
+    "bbox": [
+      314.2,
+      162.0,
+      524.2,
+      352.5
+    ]
+  },
+  {
+    "id": "Jupiter_p5_1",
+    "file": "data/figures/Jupiter_p5_1.png",
+    "document": "Jupiter",
+    "page": 5,
+    "width": 250,
+    "height": 211,
+    "bbox": [
+      362.2,
+      261.0,
+      549.8,
+      419.2
+    ]
+  },
+  {
+    "id": "Jupiter_p6_1",
+    "file": "data/figures/Jupiter_p6_1.png",
+    "document": "Jupiter",
+    "page": 6,
+    "width": 250,
+    "height": 182,
+    "bbox": [
+      46.5,
+      45.0,
+      234.0,
+      181.5
+    ]
+  },
+  {
+    "id": "Jupiter_p6_2",
+    "file": "data/figures/Jupiter_p6_2.png",
+    "document": "Jupiter",
+    "page": 6,
+    "width": 500,
+    "height": 250,
+    "bbox": [
+      174.8,
+      340.5,
+      549.8,
+      528.0
+    ]
+  },
+  {
+    "id": "Jupiter_p8_1",
+    "file": "data/figures/Jupiter_p8_1.png",
+    "document": "Jupiter",
+    "page": 8,
+    "width": 250,
+    "height": 256,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      237.0
+    ]
+  },
+  {
+    "id": "Jupiter_p8_2",
+    "file": "data/figures/Jupiter_p8_2.jpeg",
+    "document": "Jupiter",
+    "page": 8,
+    "width": 250,
+    "height": 222,
+    "bbox": [
+      362.2,
+      412.5,
+      549.8,
+      579.0
+    ]
+  },
+  {
+    "id": "Jupiter_p9_1",
+    "file": "data/figures/Jupiter_p9_1.jpeg",
+    "document": "Jupiter",
+    "page": 9,
+    "width": 500,
+    "height": 281,
+    "bbox": [
+      264.8,
+      432.8,
+      549.8,
+      593.2
+    ]
+  },
+  {
+    "id": "Jupiter_p10_1",
+    "file": "data/figures/Jupiter_p10_1.jpeg",
+    "document": "Jupiter",
+    "page": 10,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      393.0,
+      549.8,
+      580.5
+    ]
+  },
+  {
+    "id": "Jupiter_p11_1",
+    "file": "data/figures/Jupiter_p11_1.jpeg",
+    "document": "Jupiter",
+    "page": 11,
+    "width": 250,
+    "height": 215,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      206.2
+    ]
+  },
+  {
+    "id": "Jupiter_p12_1",
+    "file": "data/figures/Jupiter_p12_1.jpeg",
+    "document": "Jupiter",
+    "page": 12,
+    "width": 960,
+    "height": 315,
+    "bbox": [
+      87.8,
+      195.8,
+      508.5,
+      333.8
+    ]
+  },
+  {
+    "id": "Jupiter_p14_1",
+    "file": "data/figures/Jupiter_p14_1.jpeg",
+    "document": "Jupiter",
+    "page": 14,
+    "width": 250,
+    "height": 197,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      192.8
+    ]
+  },
+  {
+    "id": "Jupiter_p14_2",
+    "file": "data/figures/Jupiter_p14_2.png",
+    "document": "Jupiter",
+    "page": 14,
+    "width": 330,
+    "height": 288,
+    "bbox": [
+      46.5,
+      411.0,
+      271.5,
+      607.5
+    ]
+  },
+  {
+    "id": "Jupiter_p15_1",
+    "file": "data/figures/Jupiter_p15_1.png",
+    "document": "Jupiter",
+    "page": 15,
+    "width": 250,
+    "height": 368,
+    "bbox": [
+      377.2,
+      120.0,
+      549.8,
+      374.2
+    ]
+  },
+  {
+    "id": "Jupiter_p17_1",
+    "file": "data/figures/Jupiter_p17_1.jpeg",
+    "document": "Jupiter",
+    "page": 17,
+    "width": 250,
+    "height": 312,
+    "bbox": [
+      46.5,
+      389.2,
+      234.0,
+      623.2
+    ]
+  },
+  {
+    "id": "Jupiter_p18_1",
+    "file": "data/figures/Jupiter_p18_1.jpeg",
+    "document": "Jupiter",
+    "page": 18,
+    "width": 250,
+    "height": 376,
+    "bbox": [
+      384.8,
+      60.8,
+      549.8,
+      309.0
+    ]
+  },
+  {
+    "id": "Jupiter_p19_1",
+    "file": "data/figures/Jupiter_p19_1.png",
+    "document": "Jupiter",
+    "page": 19,
+    "width": 250,
+    "height": 176,
+    "bbox": [
+      46.5,
+      45.0,
+      234.0,
+      177.0
+    ]
+  },
+  {
+    "id": "Mars_p1_1",
+    "file": "data/figures/Mars_p1_1.png",
+    "document": "Mars",
+    "page": 1,
+    "width": 330,
+    "height": 330,
+    "bbox": [
+      331.5,
+      162.0,
+      541.5,
+      372.0
+    ]
+  },
+  {
+    "id": "Mars_p4_1",
+    "file": "data/figures/Mars_p4_1.png",
+    "document": "Mars",
+    "page": 4,
+    "width": 500,
+    "height": 210,
+    "bbox": [
+      287.2,
+      354.8,
+      549.8,
+      465.0
+    ]
+  },
+  {
+    "id": "Mars_p5_1",
+    "file": "data/figures/Mars_p5_1.png",
+    "document": "Mars",
+    "page": 5,
+    "width": 500,
+    "height": 375,
+    "bbox": [
+      294.8,
+      45.0,
+      549.8,
+      236.2
+    ]
+  },
+  {
+    "id": "Mars_p6_1",
+    "file": "data/figures/Mars_p6_1.jpeg",
+    "document": "Mars",
+    "page": 6,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      363.0,
+      44.2,
+      550.5,
+      231.8
+    ]
+  },
+  {
+    "id": "Mars_p7_1",
+    "file": "data/figures/Mars_p7_1.png",
+    "document": "Mars",
+    "page": 7,
+    "width": 500,
+    "height": 229,
+    "bbox": [
+      249.8,
+      45.0,
+      549.8,
+      182.2
+    ]
+  },
+  {
+    "id": "Mars_p8_1",
+    "file": "data/figures/Mars_p8_1.png",
+    "document": "Mars",
+    "page": 8,
+    "width": 330,
+    "height": 209,
+    "bbox": [
+      324.8,
+      45.0,
+      549.8,
+      187.5
+    ]
+  },
+  {
+    "id": "Mars_p9_1",
+    "file": "data/figures/Mars_p9_1.jpeg",
+    "document": "Mars",
+    "page": 9,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      232.5
+    ]
+  },
+  {
+    "id": "Mars_p9_2",
+    "file": "data/figures/Mars_p9_2.jpeg",
+    "document": "Mars",
+    "page": 9,
+    "width": 250,
+    "height": 352,
+    "bbox": [
+      399.8,
+      423.0,
+      549.8,
+      633.8
+    ]
+  },
+  {
+    "id": "Mars_p10_1",
+    "file": "data/figures/Mars_p10_1.png",
+    "document": "Mars",
+    "page": 10,
+    "width": 250,
+    "height": 215,
+    "bbox": [
+      399.8,
+      45.0,
+      549.8,
+      174.0
+    ]
+  },
+  {
+    "id": "Mars_p10_2",
+    "file": "data/figures/Mars_p10_2.jpeg",
+    "document": "Mars",
+    "page": 10,
+    "width": 250,
+    "height": 166,
+    "bbox": [
+      312.8,
+      225.8,
+      450.8,
+      317.2
+    ]
+  },
+  {
+    "id": "Mars_p10_3",
+    "file": "data/figures/Mars_p10_3.jpeg",
+    "document": "Mars",
+    "page": 10,
+    "width": 250,
+    "height": 187,
+    "bbox": [
+      237.0,
+      379.5,
+      359.2,
+      471.0
+    ]
+  },
+  {
+    "id": "Mars_p11_1",
+    "file": "data/figures/Mars_p11_1.png",
+    "document": "Mars",
+    "page": 11,
+    "width": 250,
+    "height": 193,
+    "bbox": [
+      362.2,
+      433.5,
+      549.8,
+      578.2
+    ]
+  },
+  {
+    "id": "Mars_p11_2",
+    "file": "data/figures/Mars_p11_2.jpeg",
+    "document": "Mars",
+    "page": 11,
+    "width": 500,
+    "height": 187,
+    "bbox": [
+      83.2,
+      39.7,
+      334.5,
+      133.5
+    ]
+  },
+  {
+    "id": "Mars_p11_3",
+    "file": "data/figures/Mars_p11_3.jpeg",
+    "document": "Mars",
+    "page": 11,
+    "width": 250,
+    "height": 163,
+    "bbox": [
+      307.5,
+      195.8,
+      452.2,
+      290.2
+    ]
+  },
+  {
+    "id": "Mars_p13_1",
+    "file": "data/figures/Mars_p13_1.jpeg",
+    "document": "Mars",
+    "page": 13,
+    "width": 500,
+    "height": 205,
+    "bbox": [
+      212.2,
+      226.5,
+      549.8,
+      365.2
+    ]
+  },
+  {
+    "id": "Mars_p13_2",
+    "file": "data/figures/Mars_p13_2.jpeg",
+    "document": "Mars",
+    "page": 13,
+    "width": 250,
+    "height": 182,
+    "bbox": [
+      362.2,
+      499.5,
+      549.8,
+      636.0
+    ]
+  },
+  {
+    "id": "Mars_p15_1",
+    "file": "data/figures/Mars_p15_1.png",
+    "document": "Mars",
+    "page": 15,
+    "width": 330,
+    "height": 248,
+    "bbox": [
+      324.8,
+      465.8,
+      549.8,
+      635.2
+    ]
+  },
+  {
+    "id": "Mars_p16_1",
+    "file": "data/figures/Mars_p16_1.jpeg",
+    "document": "Mars",
+    "page": 16,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      399.8,
+      262.5,
+      549.8,
+      412.5
+    ]
+  },
+  {
+    "id": "Mars_p17_1",
+    "file": "data/figures/Mars_p17_1.jpeg",
+    "document": "Mars",
+    "page": 17,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      232.5
+    ]
+  },
+  {
+    "id": "Mars_p18_1",
+    "file": "data/figures/Mars_p18_1.jpeg",
+    "document": "Mars",
+    "page": 18,
+    "width": 250,
+    "height": 227,
+    "bbox": [
+      377.2,
+      532.5,
+      549.8,
+      689.2
+    ]
+  },
+  {
+    "id": "Mars_p19_1",
+    "file": "data/figures/Mars_p19_1.jpeg",
+    "document": "Mars",
+    "page": 19,
+    "width": 250,
+    "height": 283,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      257.2
+    ]
+  },
+  {
+    "id": "Mars_p19_2",
+    "file": "data/figures/Mars_p19_2.jpeg",
+    "document": "Mars",
+    "page": 19,
+    "width": 500,
+    "height": 378,
+    "bbox": [
+      264.8,
+      374.2,
+      549.8,
+      590.2
+    ]
+  },
+  {
+    "id": "Mars_p20_1",
+    "file": "data/figures/Mars_p20_1.jpeg",
+    "document": "Mars",
+    "page": 20,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      65.2,
+      549.8,
+      252.8
+    ]
+  },
+  {
+    "id": "Mars_p22_1",
+    "file": "data/figures/Mars_p22_1.png",
+    "document": "Mars",
+    "page": 22,
+    "width": 330,
+    "height": 251,
+    "bbox": [
+      324.8,
+      45.0,
+      549.8,
+      216.0
+    ]
+  },
+  {
+    "id": "Mars_p23_1",
+    "file": "data/figures/Mars_p23_1.jpeg",
+    "document": "Mars",
+    "page": 23,
+    "width": 330,
+    "height": 186,
+    "bbox": [
+      324.8,
+      45.0,
+      549.8,
+      171.8
+    ]
+  },
+  {
+    "id": "Mars_p23_2",
+    "file": "data/figures/Mars_p23_2.jpeg",
+    "document": "Mars",
+    "page": 23,
+    "width": 250,
+    "height": 314,
+    "bbox": [
+      362.2,
+      381.0,
+      549.8,
+      616.5
+    ]
+  },
+  {
+    "id": "Moon_p1_1",
+    "file": "data/figures/Moon_p1_1.png",
+    "document": "Moon",
+    "page": 1,
+    "width": 330,
+    "height": 314,
+    "bbox": [
+      364.8,
+      143.7,
+      544.2,
+      314.8
+    ]
+  },
+  {
+    "id": "Moon_p3_1",
+    "file": "data/figures/Moon_p3_1.png",
+    "document": "Moon",
+    "page": 3,
+    "width": 250,
+    "height": 209,
+    "bbox": [
+      391.1,
+      203.9,
+      551.3,
+      337.9
+    ]
+  },
+  {
+    "id": "Moon_p4_1",
+    "file": "data/figures/Moon_p4_1.jpeg",
+    "document": "Moon",
+    "page": 4,
+    "width": 250,
+    "height": 193,
+    "bbox": [
+      391.1,
+      239.8,
+      551.3,
+      363.5
+    ]
+  },
+  {
+    "id": "Moon_p5_1",
+    "file": "data/figures/Moon_p5_1.jpeg",
+    "document": "Moon",
+    "page": 5,
+    "width": 500,
+    "height": 306,
+    "bbox": [
+      307.7,
+      61.0,
+      551.3,
+      209.7
+    ]
+  },
+  {
+    "id": "Moon_p5_2",
+    "file": "data/figures/Moon_p5_2.png",
+    "document": "Moon",
+    "page": 5,
+    "width": 500,
+    "height": 250,
+    "bbox": [
+      307.7,
+      439.8,
+      551.3,
+      561.5
+    ]
+  },
+  {
+    "id": "Moon_p7_1",
+    "file": "data/figures/Moon_p7_1.png",
+    "document": "Moon",
+    "page": 7,
+    "width": 250,
+    "height": 215,
+    "bbox": [
+      391.1,
+      43.7,
+      551.3,
+      181.5
+    ]
+  },
+  {
+    "id": "Moon_p7_2",
+    "file": "data/figures/Moon_p7_2.jpeg",
+    "document": "Moon",
+    "page": 7,
+    "width": 250,
+    "height": 253,
+    "bbox": [
+      391.1,
+      310.3,
+      551.3,
+      472.4
+    ]
+  },
+  {
+    "id": "Moon_p8_1",
+    "file": "data/figures/Moon_p8_1.png",
+    "document": "Moon",
+    "page": 8,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      301.3,
+      39.2,
+      424.4,
+      162.3
+    ]
+  },
+  {
+    "id": "Moon_p8_2",
+    "file": "data/figures/Moon_p8_2.png",
+    "document": "Moon",
+    "page": 8,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      426.9,
+      39.2,
+      550.0,
+      162.3
+    ]
+  },
+  {
+    "id": "Moon_p8_3",
+    "file": "data/figures/Moon_p8_3.png",
+    "document": "Moon",
+    "page": 8,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      301.3,
+      189.8,
+      424.4,
+      312.9
+    ]
+  },
+  {
+    "id": "Moon_p8_4",
+    "file": "data/figures/Moon_p8_4.png",
+    "document": "Moon",
+    "page": 8,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      426.9,
+      189.8,
+      550.0,
+      312.9
+    ]
+  },
+  {
+    "id": "Moon_p8_5",
+    "file": "data/figures/Moon_p8_5.jpeg",
+    "document": "Moon",
+    "page": 8,
+    "width": 330,
+    "height": 212,
+    "bbox": [
+      339.8,
+      344.3,
+      551.3,
+      480.1
+    ]
+  },
+  {
+    "id": "Moon_p9_1",
+    "file": "data/figures/Moon_p9_1.png",
+    "document": "Moon",
+    "page": 9,
+    "width": 330,
+    "height": 248,
+    "bbox": [
+      339.8,
+      43.7,
+      551.3,
+      202.6
+    ]
+  },
+  {
+    "id": "Moon_p9_2",
+    "file": "data/figures/Moon_p9_2.png",
+    "document": "Moon",
+    "page": 9,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      277.6,
+      551.3,
+      437.8
+    ]
+  },
+  {
+    "id": "Moon_p9_3",
+    "file": "data/figures/Moon_p9_3.png",
+    "document": "Moon",
+    "page": 9,
+    "width": 250,
+    "height": 230,
+    "bbox": [
+      391.1,
+      489.8,
+      551.3,
+      637.2
+    ]
+  },
+  {
+    "id": "Moon_p10_1",
+    "file": "data/figures/Moon_p10_1.jpeg",
+    "document": "Moon",
+    "page": 10,
+    "width": 250,
+    "height": 203,
+    "bbox": [
+      391.1,
+      43.7,
+      551.3,
+      173.8
+    ]
+  },
+  {
+    "id": "Moon_p10_2",
+    "file": "data/figures/Moon_p10_2.jpeg",
+    "document": "Moon",
+    "page": 10,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      296.8,
+      551.3,
+      457.1
+    ]
+  },
+  {
+    "id": "Moon_p11_1",
+    "file": "data/figures/Moon_p11_1.jpeg",
+    "document": "Moon",
+    "page": 11,
+    "width": 250,
+    "height": 186,
+    "bbox": [
+      391.1,
+      43.7,
+      551.3,
+      162.9
+    ]
+  },
+  {
+    "id": "Moon_p11_2",
+    "file": "data/figures/Moon_p11_2.png",
+    "document": "Moon",
+    "page": 11,
+    "width": 330,
+    "height": 163,
+    "bbox": [
+      339.8,
+      214.2,
+      551.3,
+      318.6
+    ]
+  },
+  {
+    "id": "Moon_p11_3",
+    "file": "data/figures/Moon_p11_3.png",
+    "document": "Moon",
+    "page": 11,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      394.9,
+      551.3,
+      555.1
+    ]
+  },
+  {
+    "id": "Moon_p12_1",
+    "file": "data/figures/Moon_p12_1.png",
+    "document": "Moon",
+    "page": 12,
+    "width": 250,
+    "height": 219,
+    "bbox": [
+      391.1,
+      488.5,
+      551.3,
+      628.8
+    ]
+  },
+  {
+    "id": "Moon_p14_1",
+    "file": "data/figures/Moon_p14_1.png",
+    "document": "Moon",
+    "page": 14,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      210.3,
+      551.3,
+      370.5
+    ]
+  },
+  {
+    "id": "Moon_p15_1",
+    "file": "data/figures/Moon_p15_1.jpeg",
+    "document": "Moon",
+    "page": 15,
+    "width": 960,
+    "height": 384,
+    "bbox": [
+      57.8,
+      38.6,
+      538.5,
+      230.8
+    ]
+  },
+  {
+    "id": "Moon_p16_1",
+    "file": "data/figures/Moon_p16_1.jpeg",
+    "document": "Moon",
+    "page": 16,
+    "width": 250,
+    "height": 166,
+    "bbox": [
+      391.1,
+      43.7,
+      551.3,
+      150.1
+    ]
+  },
+  {
+    "id": "Moon_p16_2",
+    "file": "data/figures/Moon_p16_2.jpeg",
+    "document": "Moon",
+    "page": 16,
+    "width": 250,
+    "height": 246,
+    "bbox": [
+      346.2,
+      196.9,
+      446.8,
+      296.2
+    ]
+  },
+  {
+    "id": "Moon_p16_3",
+    "file": "data/figures/Moon_p16_3.jpeg",
+    "document": "Moon",
+    "page": 16,
+    "width": 250,
+    "height": 248,
+    "bbox": [
+      449.4,
+      196.9,
+      550.0,
+      296.2
+    ]
+  },
+  {
+    "id": "Moon_p17_1",
+    "file": "data/figures/Moon_p17_1.jpeg",
+    "document": "Moon",
+    "page": 17,
+    "width": 250,
+    "height": 190,
+    "bbox": [
+      391.1,
+      43.7,
+      551.3,
+      165.5
+    ]
+  },
+  {
+    "id": "Moon_p17_2",
+    "file": "data/figures/Moon_p17_2.png",
+    "document": "Moon",
+    "page": 17,
+    "width": 250,
+    "height": 225,
+    "bbox": [
+      391.1,
+      500.0,
+      551.3,
+      644.2
+    ]
+  },
+  {
+    "id": "Moon_p18_1",
+    "file": "data/figures/Moon_p18_1.jpeg",
+    "document": "Moon",
+    "page": 18,
+    "width": 250,
+    "height": 192,
+    "bbox": [
+      391.1,
+      129.6,
+      551.3,
+      252.6
+    ]
+  },
+  {
+    "id": "Moon_p18_2",
+    "file": "data/figures/Moon_p18_2.jpeg",
+    "document": "Moon",
+    "page": 18,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      351.3,
+      551.3,
+      511.5
+    ]
+  },
+  {
+    "id": "Moon_p19_1",
+    "file": "data/figures/Moon_p19_1.jpeg",
+    "document": "Moon",
+    "page": 19,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      43.7,
+      551.3,
+      203.9
+    ]
+  },
+  {
+    "id": "Moon_p20_1",
+    "file": "data/figures/Moon_p20_1.jpeg",
+    "document": "Moon",
+    "page": 20,
+    "width": 250,
+    "height": 187,
+    "bbox": [
+      391.1,
+      133.4,
+      551.3,
+      253.3
+    ]
+  },
+  {
+    "id": "Moon_p20_2",
+    "file": "data/figures/Moon_p20_2.png",
+    "document": "Moon",
+    "page": 20,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      340.4,
+      551.3,
+      500.6
+    ]
+  },
+  {
+    "id": "Moon_p20_3",
+    "file": "data/figures/Moon_p20_3.jpeg",
+    "document": "Moon",
+    "page": 20,
+    "width": 250,
+    "height": 251,
+    "bbox": [
+      391.1,
+      552.6,
+      551.3,
+      713.4
+    ]
+  },
+  {
+    "id": "Moon_p21_1",
+    "file": "data/figures/Moon_p21_1.jpeg",
+    "document": "Moon",
+    "page": 21,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      61.0,
+      551.3,
+      221.2
+    ]
+  },
+  {
+    "id": "Moon_p22_1",
+    "file": "data/figures/Moon_p22_1.jpeg",
+    "document": "Moon",
+    "page": 22,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      391.1,
+      43.7,
+      551.3,
+      203.9
+    ]
+  },
+  {
+    "id": "Moon_p23_1",
+    "file": "data/figures/Moon_p23_1.jpeg",
+    "document": "Moon",
+    "page": 23,
+    "width": 250,
+    "height": 167,
+    "bbox": [
+      391.1,
+      293.6,
+      551.3,
+      400.7
+    ]
+  },
+  {
+    "id": "Moon_p24_1",
+    "file": "data/figures/Moon_p24_1.jpeg",
+    "document": "Moon",
+    "page": 24,
+    "width": 250,
+    "height": 289,
+    "bbox": [
+      406.4,
+      259.7,
+      534.6,
+      408.4
+    ]
+  },
+  {
+    "id": "Moon_p24_2",
+    "file": "data/figures/Moon_p24_2.jpeg",
+    "document": "Moon",
+    "page": 24,
+    "width": 250,
+    "height": 198,
+    "bbox": [
+      294.9,
+      448.1,
+      418.6,
+      546.1
+    ]
+  },
+  {
+    "id": "Moon_p24_3",
+    "file": "data/figures/Moon_p24_3.jpeg",
+    "document": "Moon",
+    "page": 24,
+    "width": 250,
+    "height": 190,
+    "bbox": [
+      421.2,
+      448.1,
+      550.0,
+      546.1
+    ]
+  },
+  {
+    "id": "Moon_p25_1",
+    "file": "data/figures/Moon_p25_1.jpeg",
+    "document": "Moon",
+    "page": 25,
+    "width": 250,
+    "height": 300,
+    "bbox": [
+      421.8,
+      39.2,
+      550.0,
+      193.0
+    ]
+  },
+  {
+    "id": "Moon_p25_2",
+    "file": "data/figures/Moon_p25_2.png",
+    "document": "Moon",
+    "page": 25,
+    "width": 250,
+    "height": 187,
+    "bbox": [
+      291.1,
+      39.2,
+      419.3,
+      135.3
+    ]
+  },
+  {
+    "id": "Saturn_p3_1",
+    "file": "data/figures/Saturn_p3_1.png",
+    "document": "Saturn",
+    "page": 3,
+    "width": 500,
+    "height": 250,
+    "bbox": [
+      46.5,
+      527.2,
+      331.5,
+      669.8
+    ]
+  },
+  {
+    "id": "Saturn_p5_1",
+    "file": "data/figures/Saturn_p5_1.jpeg",
+    "document": "Saturn",
+    "page": 5,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      213.8,
+      549.8,
+      401.2
+    ]
+  },
+  {
+    "id": "Saturn_p6_1",
+    "file": "data/figures/Saturn_p6_1.jpeg",
+    "document": "Saturn",
+    "page": 6,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      148.5,
+      549.8,
+      336.0
+    ]
+  },
+  {
+    "id": "Saturn_p6_2",
+    "file": "data/figures/Saturn_p6_2.png",
+    "document": "Saturn",
+    "page": 6,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      257.2,
+      390.8,
+      403.5,
+      537.0
+    ]
+  },
+  {
+    "id": "Saturn_p6_3",
+    "file": "data/figures/Saturn_p6_3.jpeg",
+    "document": "Saturn",
+    "page": 6,
+    "width": 250,
+    "height": 259,
+    "bbox": [
+      406.5,
+      390.8,
+      548.2,
+      537.8
+    ]
+  },
+  {
+    "id": "Saturn_p7_1",
+    "file": "data/figures/Saturn_p7_1.jpeg",
+    "document": "Saturn",
+    "page": 7,
+    "width": 250,
+    "height": 287,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      260.2
+    ]
+  },
+  {
+    "id": "Saturn_p7_2",
+    "file": "data/figures/Saturn_p7_2.jpeg",
+    "document": "Saturn",
+    "page": 7,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      390.8,
+      549.8,
+      578.2
+    ]
+  },
+  {
+    "id": "Saturn_p8_1",
+    "file": "data/figures/Saturn_p8_1.jpeg",
+    "document": "Saturn",
+    "page": 8,
+    "width": 250,
+    "height": 158,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      163.5
+    ]
+  },
+  {
+    "id": "Saturn_p8_2",
+    "file": "data/figures/Saturn_p8_2.png",
+    "document": "Saturn",
+    "page": 8,
+    "width": 250,
+    "height": 188,
+    "bbox": [
+      362.2,
+      209.2,
+      549.8,
+      350.2
+    ]
+  },
+  {
+    "id": "Saturn_p8_3",
+    "file": "data/figures/Saturn_p8_3.jpeg",
+    "document": "Saturn",
+    "page": 8,
+    "width": 250,
+    "height": 159,
+    "bbox": [
+      362.2,
+      411.0,
+      549.8,
+      530.2
+    ]
+  },
+  {
+    "id": "Saturn_p9_1",
+    "file": "data/figures/Saturn_p9_1.jpeg",
+    "document": "Saturn",
+    "page": 9,
+    "width": 500,
+    "height": 182,
+    "bbox": [
+      249.8,
+      156.0,
+      549.8,
+      264.8
+    ]
+  },
+  {
+    "id": "Saturn_p11_1",
+    "file": "data/figures/Saturn_p11_1.jpeg",
+    "document": "Saturn",
+    "page": 11,
+    "width": 250,
+    "height": 307,
+    "bbox": [
+      414.8,
+      429.0,
+      549.8,
+      594.8
+    ]
+  },
+  {
+    "id": "Saturn_p11_2",
+    "file": "data/figures/Saturn_p11_2.jpeg",
+    "document": "Saturn",
+    "page": 11,
+    "width": 250,
+    "height": 168,
+    "bbox": [
+      46.5,
+      429.0,
+      234.0,
+      555.0
+    ]
+  },
+  {
+    "id": "Saturn_p13_1",
+    "file": "data/figures/Saturn_p13_1.jpeg",
+    "document": "Saturn",
+    "page": 13,
+    "width": 250,
+    "height": 155,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      161.2
+    ]
+  },
+  {
+    "id": "Solar_System_p1_1",
+    "file": "data/figures/Solar_System_p1_1.png",
+    "document": "Solar_System",
+    "page": 1,
+    "width": 330,
+    "height": 186,
+    "bbox": [
+      322.7,
+      150.0,
+      548.0,
+      277.0
+    ]
+  },
+  {
+    "id": "Solar_System_p3_1",
+    "file": "data/figures/Solar_System_p3_1.jpeg",
+    "document": "Solar_System",
+    "page": 3,
+    "width": 500,
+    "height": 333,
+    "bbox": [
+      318.6,
+      44.2,
+      550.7,
+      198.5
+    ]
+  },
+  {
+    "id": "Solar_System_p4_1",
+    "file": "data/figures/Solar_System_p4_1.png",
+    "document": "Solar_System",
+    "page": 4,
+    "width": 250,
+    "height": 221,
+    "bbox": [
+      380.0,
+      98.8,
+      550.7,
+      249.7
+    ]
+  },
+  {
+    "id": "Solar_System_p4_2",
+    "file": "data/figures/Solar_System_p4_2.jpeg",
+    "document": "Solar_System",
+    "page": 4,
+    "width": 250,
+    "height": 175,
+    "bbox": [
+      380.0,
+      474.2,
+      550.7,
+      593.7
+    ]
+  },
+  {
+    "id": "Solar_System_p5_1",
+    "file": "data/figures/Solar_System_p5_1.png",
+    "document": "Solar_System",
+    "page": 5,
+    "width": 250,
+    "height": 188,
+    "bbox": [
+      380.0,
+      126.8,
+      550.7,
+      255.1
+    ]
+  },
+  {
+    "id": "Solar_System_p5_2",
+    "file": "data/figures/Solar_System_p5_2.png",
+    "document": "Solar_System",
+    "page": 5,
+    "width": 250,
+    "height": 188,
+    "bbox": [
+      380.0,
+      322.7,
+      550.7,
+      451.0
+    ]
+  },
+  {
+    "id": "Solar_System_p6_1",
+    "file": "data/figures/Solar_System_p6_1.png",
+    "document": "Solar_System",
+    "page": 6,
+    "width": 250,
+    "height": 186,
+    "bbox": [
+      380.0,
+      282.4,
+      550.7,
+      409.4
+    ]
+  },
+  {
+    "id": "Solar_System_p7_1",
+    "file": "data/figures/Solar_System_p7_1.jpeg",
+    "document": "Solar_System",
+    "page": 7,
+    "width": 500,
+    "height": 281,
+    "bbox": [
+      318.6,
+      57.8,
+      549.3,
+      187.5
+    ]
+  },
+  {
+    "id": "Solar_System_p7_2",
+    "file": "data/figures/Solar_System_p7_2.jpeg",
+    "document": "Solar_System",
+    "page": 7,
+    "width": 500,
+    "height": 292,
+    "bbox": [
+      318.6,
+      243.5,
+      549.3,
+      378.7
+    ]
+  },
+  {
+    "id": "Solar_System_p8_1",
+    "file": "data/figures/Solar_System_p8_1.jpeg",
+    "document": "Solar_System",
+    "page": 8,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      90.6,
+      550.7,
+      261.3
+    ]
+  },
+  {
+    "id": "Solar_System_p9_1",
+    "file": "data/figures/Solar_System_p9_1.jpeg",
+    "document": "Solar_System",
+    "page": 9,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      44.2,
+      550.7,
+      214.8
+    ]
+  },
+  {
+    "id": "Solar_System_p10_1",
+    "file": "data/figures/Solar_System_p10_1.png",
+    "document": "Solar_System",
+    "page": 10,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      44.2,
+      550.7,
+      214.8
+    ]
+  },
+  {
+    "id": "Solar_System_p11_1",
+    "file": "data/figures/Solar_System_p11_1.jpeg",
+    "document": "Solar_System",
+    "page": 11,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      332.9,
+      550.7,
+      503.6
+    ]
+  },
+  {
+    "id": "Solar_System_p13_1",
+    "file": "data/figures/Solar_System_p13_1.png",
+    "document": "Solar_System",
+    "page": 13,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      141.1,
+      550.7,
+      311.8
+    ]
+  },
+  {
+    "id": "Solar_System_p13_2",
+    "file": "data/figures/Solar_System_p13_2.png",
+    "document": "Solar_System",
+    "page": 13,
+    "width": 250,
+    "height": 200,
+    "bbox": [
+      380.0,
+      392.3,
+      550.7,
+      528.8
+    ]
+  },
+  {
+    "id": "Solar_System_p14_1",
+    "file": "data/figures/Solar_System_p14_1.png",
+    "document": "Solar_System",
+    "page": 14,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      206.7,
+      550.7,
+      377.3
+    ]
+  },
+  {
+    "id": "Solar_System_p15_1",
+    "file": "data/figures/Solar_System_p15_1.png",
+    "document": "Solar_System",
+    "page": 15,
+    "width": 330,
+    "height": 220,
+    "bbox": [
+      325.4,
+      44.2,
+      550.7,
+      194.4
+    ]
+  },
+  {
+    "id": "Solar_System_p15_2",
+    "file": "data/figures/Solar_System_p15_2.png",
+    "document": "Solar_System",
+    "page": 15,
+    "width": 250,
+    "height": 215,
+    "bbox": [
+      380.0,
+      348.6,
+      550.7,
+      495.4
+    ]
+  },
+  {
+    "id": "Solar_System_p16_1",
+    "file": "data/figures/Solar_System_p16_1.jpeg",
+    "document": "Solar_System",
+    "page": 16,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      44.2,
+      550.7,
+      214.8
+    ]
+  },
+  {
+    "id": "Solar_System_p16_2",
+    "file": "data/figures/Solar_System_p16_2.jpeg",
+    "document": "Solar_System",
+    "page": 16,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      342.5,
+      550.7,
+      513.1
+    ]
+  },
+  {
+    "id": "Solar_System_p17_1",
+    "file": "data/figures/Solar_System_p17_1.jpeg",
+    "document": "Solar_System",
+    "page": 17,
+    "width": 960,
+    "height": 408,
+    "bbox": [
+      83.1,
+      38.7,
+      513.1,
+      221.7
+    ]
+  },
+  {
+    "id": "Solar_System_p18_1",
+    "file": "data/figures/Solar_System_p18_1.png",
+    "document": "Solar_System",
+    "page": 18,
+    "width": 250,
+    "height": 260,
+    "bbox": [
+      380.0,
+      145.9,
+      550.7,
+      323.4
+    ]
+  },
+  {
+    "id": "Solar_System_p19_1",
+    "file": "data/figures/Solar_System_p19_1.png",
+    "document": "Solar_System",
+    "page": 19,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      44.2,
+      550.7,
+      214.8
+    ]
+  },
+  {
+    "id": "Solar_System_p19_2",
+    "file": "data/figures/Solar_System_p19_2.png",
+    "document": "Solar_System",
+    "page": 19,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      380.0,
+      386.9,
+      550.7,
+      557.5
+    ]
+  },
+  {
+    "id": "Solar_System_p20_1",
+    "file": "data/figures/Solar_System_p20_1.jpeg",
+    "document": "Solar_System",
+    "page": 20,
+    "width": 250,
+    "height": 260,
+    "bbox": [
+      45.6,
+      44.2,
+      216.2,
+      221.7
+    ]
+  },
+  {
+    "id": "Solar_System_p21_1",
+    "file": "data/figures/Solar_System_p21_1.png",
+    "document": "Solar_System",
+    "page": 21,
+    "width": 960,
+    "height": 728,
+    "bbox": [
+      45.6,
+      38.7,
+      557.5,
+      427.1
+    ]
+  },
+  {
+    "id": "Sun_p1_1",
+    "file": "data/figures/Sun_p1_1.png",
+    "document": "Sun",
+    "page": 1,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      332.2,
+      162.0,
+      519.8,
+      349.5
+    ]
+  },
+  {
+    "id": "Sun_p3_1",
+    "file": "data/figures/Sun_p3_1.png",
+    "document": "Sun",
+    "page": 3,
+    "width": 330,
+    "height": 186,
+    "bbox": [
+      302.2,
+      378.8,
+      549.8,
+      518.2
+    ]
+  },
+  {
+    "id": "Sun_p5_1",
+    "file": "data/figures/Sun_p5_1.png",
+    "document": "Sun",
+    "page": 5,
+    "width": 960,
+    "height": 480,
+    "bbox": [
+      46.5,
+      172.5,
+      466.5,
+      382.5
+    ]
+  },
+  {
+    "id": "Sun_p6_1",
+    "file": "data/figures/Sun_p6_1.png",
+    "document": "Sun",
+    "page": 6,
+    "width": 250,
+    "height": 158,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      163.5
+    ]
+  },
+  {
+    "id": "Sun_p7_1",
+    "file": "data/figures/Sun_p7_1.jpeg",
+    "document": "Sun",
+    "page": 7,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      479.2,
+      549.8,
+      666.8
+    ]
+  },
+  {
+    "id": "Sun_p8_1",
+    "file": "data/figures/Sun_p8_1.jpeg",
+    "document": "Sun",
+    "page": 8,
+    "width": 250,
+    "height": 176,
+    "bbox": [
+      46.5,
+      288.8,
+      234.0,
+      420.8
+    ]
+  },
+  {
+    "id": "Sun_p8_2",
+    "file": "data/figures/Sun_p8_2.jpeg",
+    "document": "Sun",
+    "page": 8,
+    "width": 250,
+    "height": 198,
+    "bbox": [
+      362.2,
+      536.2,
+      549.8,
+      684.8
+    ]
+  },
+  {
+    "id": "Sun_p10_1",
+    "file": "data/figures/Sun_p10_1.jpeg",
+    "document": "Sun",
+    "page": 10,
+    "width": 250,
+    "height": 212,
+    "bbox": [
+      362.2,
+      207.8,
+      549.8,
+      366.8
+    ]
+  },
+  {
+    "id": "Sun_p11_1",
+    "file": "data/figures/Sun_p11_1.jpeg",
+    "document": "Sun",
+    "page": 11,
+    "width": 250,
+    "height": 180,
+    "bbox": [
+      362.2,
+      591.8,
+      549.8,
+      726.8
+    ]
+  },
+  {
+    "id": "Sun_p12_1",
+    "file": "data/figures/Sun_p12_1.png",
+    "document": "Sun",
+    "page": 12,
+    "width": 250,
+    "height": 166,
+    "bbox": [
+      46.5,
+      356.2,
+      234.0,
+      480.8
+    ]
+  },
+  {
+    "id": "Sun_p13_1",
+    "file": "data/figures/Sun_p13_1.jpeg",
+    "document": "Sun",
+    "page": 13,
+    "width": 500,
+    "height": 296,
+    "bbox": [
+      212.2,
+      357.8,
+      549.8,
+      557.2
+    ]
+  },
+  {
+    "id": "Sun_p14_1",
+    "file": "data/figures/Sun_p14_1.png",
+    "document": "Sun",
+    "page": 14,
+    "width": 500,
+    "height": 345,
+    "bbox": [
+      249.8,
+      258.8,
+      549.8,
+      465.8
+    ]
+  },
+  {
+    "id": "Sun_p15_1",
+    "file": "data/figures/Sun_p15_1.png",
+    "document": "Sun",
+    "page": 15,
+    "width": 250,
+    "height": 221,
+    "bbox": [
+      46.5,
+      65.2,
+      234.0,
+      231.0
+    ]
+  },
+  {
+    "id": "Sun_p16_1",
+    "file": "data/figures/Sun_p16_1.png",
+    "document": "Sun",
+    "page": 16,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      362.2,
+      312.8,
+      549.8,
+      500.2
+    ]
+  },
+  {
+    "id": "Sun_p17_1",
+    "file": "data/figures/Sun_p17_1.png",
+    "document": "Sun",
+    "page": 17,
+    "width": 250,
+    "height": 248,
+    "bbox": [
+      362.2,
+      45.0,
+      549.8,
+      231.0
+    ]
+  },
+  {
+    "id": "Sun_p17_2",
+    "file": "data/figures/Sun_p17_2.png",
+    "document": "Sun",
+    "page": 17,
+    "width": 250,
+    "height": 260,
+    "bbox": [
+      362.2,
+      402.8,
+      549.8,
+      597.8
+    ]
+  },
+  {
+    "id": "Sun_p18_1",
+    "file": "data/figures/Sun_p18_1.jpeg",
+    "document": "Sun",
+    "page": 18,
+    "width": 330,
+    "height": 247,
+    "bbox": [
+      324.8,
+      288.8,
+      549.8,
+      456.8
+    ]
+  },
+  {
+    "id": "Sun_p19_1",
+    "file": "data/figures/Sun_p19_1.png",
+    "document": "Sun",
+    "page": 19,
+    "width": 330,
+    "height": 297,
+    "bbox": [
+      324.8,
+      45.0,
+      549.8,
+      247.5
+    ]
+  },
+  {
+    "id": "Sun_p19_2",
+    "file": "data/figures/Sun_p19_2.jpeg",
+    "document": "Sun",
+    "page": 19,
+    "width": 250,
+    "height": 180,
+    "bbox": [
+      362.2,
+      414.8,
+      549.8,
+      549.8
+    ]
+  },
+  {
+    "id": "Sun_p20_1",
+    "file": "data/figures/Sun_p20_1.png",
+    "document": "Sun",
+    "page": 20,
+    "width": 250,
+    "height": 178,
+    "bbox": [
+      362.2,
+      65.2,
+      549.8,
+      198.8
+    ]
+  },
+  {
+    "id": "Sun_p21_1",
+    "file": "data/figures/Sun_p21_1.png",
+    "document": "Sun",
+    "page": 21,
+    "width": 250,
+    "height": 250,
+    "bbox": [
+      46.5,
+      45.0,
+      234.0,
+      232.5
+    ]
+  },
+  {
+    "id": "Sun_p21_2",
+    "file": "data/figures/Sun_p21_2.jpeg",
+    "document": "Sun",
+    "page": 21,
+    "width": 250,
+    "height": 246,
+    "bbox": [
+      362.2,
+      485.2,
+      549.8,
+      669.8
+    ]
+  },
+  {
+    "id": "Sun_p22_1",
+    "file": "data/figures/Sun_p22_1.jpeg",
+    "document": "Sun",
+    "page": 22,
+    "width": 250,
+    "height": 203,
+    "bbox": [
+      46.5,
+      105.8,
+      234.0,
+      258.0
+    ]
+  },
+  {
+    "id": "Sun_p22_2",
+    "file": "data/figures/Sun_p22_2.jpeg",
+    "document": "Sun",
+    "page": 22,
+    "width": 250,
+    "height": 163,
+    "bbox": [
+      362.2,
+      526.5,
+      549.8,
+      648.8
+    ]
+  },
+  {
+    "id": "Sun_p23_1",
+    "file": "data/figures/Sun_p23_1.jpeg",
+    "document": "Sun",
+    "page": 23,
+    "width": 250,
+    "height": 300,
+    "bbox": [
+      362.2,
+      281.2,
+      549.8,
+      506.2
+    ]
+  }
+]
