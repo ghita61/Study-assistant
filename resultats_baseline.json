@@ -1,0 +1,284 @@
+{
+  "resume": {
+    "nom": "baseline",
+    "Recall@5": 0.93,
+    "MRR@10": 0.67,
+    "nDCG@5": 0.45,
+    "Precision@5": 0.36,
+    "refus hors sujet": "4/6",
+    "faux refus": "0/30",
+    "temps moyen (s)": 0.021
+  },
+  "lignes": [
+    {
+      "question": "How many planets are in the Solar System?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.4,
+      "ndcg5": 0.44149241373678083
+    },
+    {
+      "question": "Where is the asteroid belt located?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.2,
+      "ndcg5": 0.6131471927654584
+    },
+    {
+      "question": "How old is the Solar System?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.4,
+      "ndcg5": 0.49818925746641285
+    },
+    {
+      "question": "What is the Kuiper belt?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 1.0,
+      "ndcg5": 1.0
+    },
+    {
+      "question": "Where does the Sun's influence on space come to an end?",
+      "type": "paraphrase",
+      "rang": 6,
+      "recall5": 0.0,
+      "mrr10": 0.16666666666666666,
+      "prec5": 0.0,
+      "ndcg5": 0.0
+    },
+    {
+      "question": "What is the Sun mostly made of?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.4,
+      "ndcg5": 0.5531464700081437
+    },
+    {
+      "question": "What process produces the Sun's energy?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.4,
+      "ndcg5": 0.38356636737133565
+    },
+    {
+      "question": "How long does sunlight take to reach Earth?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.2,
+      "ndcg5": 0.6309297535714575
+    },
+    {
+      "question": "Which sudden bursts of energy are released from the Sun's surface?",
+      "type": "paraphrase",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.4,
+      "ndcg5": 0.5413996682199069
+    },
+    {
+      "question": "What will happen to the Sun at the end of its life?",
+      "type": "direct",
+      "rang": 5,
+      "recall5": 1.0,
+      "mrr10": 0.2,
+      "prec5": 0.2,
+      "ndcg5": 0.13120507751234178
+    },
+    {
+      "question": "How old is the Earth?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.2,
+      "ndcg5": 0.38685280723454163
+    },
+    {
+      "question": "What gases make up the Earth's atmosphere?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.4,
+      "ndcg5": 0.38356636737133565
+    },
+    {
+      "question": "What causes the seasons on our planet?",
+      "type": "paraphrase",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.2,
+      "ndcg5": 0.3391602052736161
+    },
+    {
+      "question": "What are the layers inside our planet?",
+      "type": "paraphrase",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.2,
+      "ndcg5": 0.21398626473452756
+    },
+    {
+      "question": "How did the Moon form?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.2,
+      "ndcg5": 0.21398626473452756
+    },
+    {
+      "question": "Why do we always see the same side of the Moon?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.4,
+      "ndcg5": 0.5531464700081437
+    },
+    {
+      "question": "Who were the first humans to walk on the Moon?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.2,
+      "ndcg5": 0.3391602052736161
+    },
+    {
+      "question": "What are the dark plains visible on the Moon?",
+      "type": "paraphrase",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.4,
+      "ndcg5": 0.4703652827859579
+    },
+    {
+      "question": "Why does Mars look red?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.4,
+      "ndcg5": 0.4144299250118475
+    },
+    {
+      "question": "What are the moons of Mars?",
+      "type": "direct",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.4,
+      "ndcg5": 0.36005461457723403
+    },
+    {
+      "question": "What is Olympus Mons?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.8,
+      "ndcg5": 0.8687949224876582
+    },
+    {
+      "question": "Which robotic vehicles have explored the surface of Mars?",
+      "type": "paraphrase",
+      "rang": 3,
+      "recall5": 1.0,
+      "mrr10": 0.3333333333333333,
+      "prec5": 0.6,
+      "ndcg5": 0.4468535299918563
+    },
+    {
+      "question": "What is the Great Red Spot?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.8,
+      "ndcg5": 0.8687949224876582
+    },
+    {
+      "question": "What are the Galilean moons?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.4,
+      "ndcg5": 0.5087403079104241
+    },
+    {
+      "question": "What is Jupiter made of?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.4,
+      "ndcg5": 0.4703652827859579
+    },
+    {
+      "question": "Which space probes have visited the largest planet?",
+      "type": "paraphrase",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.2,
+      "ndcg5": 0.21398626473452756
+    },
+    {
+      "question": "What are Saturn's rings made of?",
+      "type": "direct",
+      "rang": 5,
+      "recall5": 1.0,
+      "mrr10": 0.2,
+      "prec5": 0.2,
+      "ndcg5": 0.15101961822780524
+    },
+    {
+      "question": "What is the hexagon at Saturn's north pole?",
+      "type": "direct",
+      "rang": 1,
+      "recall5": 1.0,
+      "mrr10": 1.0,
+      "prec5": 0.6,
+      "ndcg5": 0.9674679834891693
+    },
+    {
+      "question": "Could Saturn float on water?",
+      "type": "paraphrase",
+      "rang": 2,
+      "recall5": 1.0,
+      "mrr10": 0.5,
+      "prec5": 0.2,
+      "ndcg5": 0.38685280723454163
+    },
+    {
+      "question": "Which probe studied the ringed planet for 13 years?",
+      "type": "paraphrase",
+      "rang": 8,
+      "recall5": 0.0,
+      "mrr10": 0.125,
+      "prec5": 0.0,
+      "ndcg5": 0.0
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "question": "How many planets are in the Solar System?",
+    "type": "direct",
+    "document": "Solar_System.pdf",
+    "keywords": [
+      "eight"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Where is the asteroid belt located?",
+    "type": "direct",
+    "document": "Solar_System.pdf",
+    "keywords": [
+      "between the orbits of mars and jupiter",
+      "between mars and jupiter"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "How old is the Solar System?",
+    "type": "direct",
+    "document": "Solar_System.pdf",
+    "keywords": [
+      "4.6 billion",
+      "4.568"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is the Kuiper belt?",
+    "type": "direct",
+    "document": "Solar_System.pdf",
+    "keywords": [
+      "kuiper belt is",
+      "the kuiper belt"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Where does the Sun's influence on space come to an end?",
+    "type": "paraphrase",
+    "document": "Solar_System.pdf",
+    "keywords": [
+      "heliopause",
+      "heliosphere"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "What is the Sun mostly made of?",
+    "type": "direct",
+    "document": "Sun.pdf",
+    "keywords": [
+      "hydrogen"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What process produces the Sun's energy?",
+    "type": "direct",
+    "document": "Sun.pdf",
+    "keywords": [
+      "nuclear fusion",
+      "fusion"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How long does sunlight take to reach Earth?",
+    "type": "direct",
+    "document": "Sun.pdf",
+    "keywords": [
+      "8 minutes",
+      "eight minutes"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Which sudden bursts of energy are released from the Sun's surface?",
+    "type": "paraphrase",
+    "document": "Sun.pdf",
+    "keywords": [
+      "solar flare",
+      "flare"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What will happen to the Sun at the end of its life?",
+    "type": "direct",
+    "document": "Sun.pdf",
+    "keywords": [
+      "red giant",
+      "white dwarf"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "How old is the Earth?",
+    "type": "direct",
+    "document": "Earth.pdf",
+    "keywords": [
+      "4.5 billion",
+      "4.54"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "What gases make up the Earth's atmosphere?",
+    "type": "direct",
+    "document": "Earth.pdf",
+    "keywords": [
+      "nitrogen"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What causes the seasons on our planet?",
+    "type": "paraphrase",
+    "document": "Earth.pdf",
+    "keywords": [
+      "axial tilt",
+      "tilt"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "What are the layers inside our planet?",
+    "type": "paraphrase",
+    "document": "Earth.pdf",
+    "keywords": [
+      "mantle",
+      "inner core"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "How did the Moon form?",
+    "type": "direct",
+    "document": "Moon.pdf",
+    "keywords": [
+      "giant impact",
+      "theia"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Why do we always see the same side of the Moon?",
+    "type": "direct",
+    "document": "Moon.pdf",
+    "keywords": [
+      "tidally locked",
+      "synchronous"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Who were the first humans to walk on the Moon?",
+    "type": "direct",
+    "document": "Moon.pdf",
+    "keywords": [
+      "apollo 11",
+      "armstrong"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "What are the dark plains visible on the Moon?",
+    "type": "paraphrase",
+    "document": "Moon.pdf",
+    "keywords": [
+      "maria",
+      "basalt"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Why does Mars look red?",
+    "type": "direct",
+    "document": "Mars.pdf",
+    "keywords": [
+      "iron oxide",
+      "iron(iii) oxide"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "What are the moons of Mars?",
+    "type": "direct",
+    "document": "Mars.pdf",
+    "keywords": [
+      "phobos",
+      "deimos"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "What is Olympus Mons?",
+    "type": "direct",
+    "document": "Mars.pdf",
+    "keywords": [
+      "olympus mons"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Which robotic vehicles have explored the surface of Mars?",
+    "type": "paraphrase",
+    "document": "Mars.pdf",
+    "keywords": [
+      "curiosity",
+      "perseverance",
+      "opportunity"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "What is the Great Red Spot?",
+    "type": "direct",
+    "document": "Jupiter.pdf",
+    "keywords": [
+      "great red spot"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "What are the Galilean moons?",
+    "type": "direct",
+    "document": "Jupiter.pdf",
+    "keywords": [
+      "ganymede"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "What is Jupiter made of?",
+    "type": "direct",
+    "document": "Jupiter.pdf",
+    "keywords": [
+      "hydrogen",
+      "helium"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Which space probes have visited the largest planet?",
+    "type": "paraphrase",
+    "document": "Jupiter.pdf",
+    "keywords": [
+      "juno spacecraft",
+      "juno mission",
+      "voyager 1",
+      "pioneer 10"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "What are Saturn's rings made of?",
+    "type": "direct",
+    "document": "Saturn.pdf",
+    "keywords": [
+      "water ice",
+      "ice particles"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "What is the hexagon at Saturn's north pole?",
+    "type": "direct",
+    "document": "Saturn.pdf",
+    "keywords": [
+      "hexagon"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Could Saturn float on water?",
+    "type": "paraphrase",
+    "document": "Saturn.pdf",
+    "keywords": [
+      "less dense than water",
+      "float"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Which probe studied the ringed planet for 13 years?",
+    "type": "paraphrase",
+    "document": "Saturn.pdf",
+    "keywords": [
+      "cassini orbiter",
+      "cassini–huygens",
+      "cassini-huygens",
+      "13 years"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Who won the 2022 World Cup?",
+    "type": "off_topic",
+    "document": null,
+    "keywords": []
+  },
+  {
+    "id": 32,
+    "question": "What is the capital of France?",
+    "type": "off_topic",
+    "document": null,
+    "keywords": []
+  },
+  {
+    "id": 33,
+    "question": "How do I bake a chocolate cake?",
+    "type": "off_topic",
+    "document": null,
+    "keywords": []
+  },
+  {
+    "id": 34,
+    "question": "Who wrote Hamlet?",
+    "type": "off_topic",
+    "document": null,
+    "keywords": []
+  },
+  {
+    "id": 35,
+    "question": "What is the surface temperature of Venus?",
+    "type": "off_topic",
+    "document": null,
+    "keywords": []
+  },
+  {
+    "id": 36,
+    "question": "How many moons does Neptune have?",
+    "type": "off_topic",
+    "document": null,
+    "keywords": []
+  }
+]
